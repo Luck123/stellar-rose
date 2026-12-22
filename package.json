@@ -1,0 +1,22 @@
+{
+  "name": "stellar-rose",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:pages": "npm run build && node -e \"require('node:fs').copyFileSync('dist/index.html','index.html')\"",
+    "test": "node --test page.test.mjs"
+  },
+  "dependencies": {
+    "@tabler/icons-react": "^3.61.0",
+    "@vitejs/plugin-react": "5.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "^0.181.2",
+    "vite": "6.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
